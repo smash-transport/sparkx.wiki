@@ -1,0 +1,2 @@
+This is the wiki of the SPARKX (Software Package for Analyzing Relativistic Kinematics in Collision eXperiments) python package.
+If you are a developer of the SPARKX package you can find some useful information here.
