@@ -1,4 +1,3 @@
-# How to Tag and Publish
 If a new version has to be tagged, follow the steps below:
 
 **Prerequisites**: Make sure that the python packages `build` and `twine` are installed on your local machine. If this is not the case, do so with

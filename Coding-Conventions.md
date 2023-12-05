@@ -1,4 +1,3 @@
-# Coding Conventions
 All modules in this package follow distinct formatting structure which is summarized in the following:
 
 ## Nomenclature
