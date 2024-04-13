@@ -60,3 +60,14 @@ tests/test_Particle.py::test_initialize_from_array_warning_invalid_pdg PASSED   
 
 ============================================================ 28 passed in 0.51s ============================================================
 ```
+
+### Checking the coverage of the tests for the whole package
+
+To check which parts of SPARKX are not covered by our unit tests, you can install
+the `pytest-cov` package and run:
+```
+pytest --cov=./ --cov-report=html
+```
+from the `sparkx` directory. This generates a directory called `htmlcov`.
+Open the `index.html` file in your browser and check the coverage of each file.
+You can click on the  different code parts and see the uncovered regions.
