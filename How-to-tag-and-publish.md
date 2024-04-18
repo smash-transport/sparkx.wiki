@@ -7,6 +7,10 @@ pip install twine
 ```
 
 1. Make sure all changes corresponding to the new version have been merged into the main branch
+   
+   1.1. Update all the version numbers in the code (documentation: `conf.py`, package: `pyproject.toml`, `setup.py`).
+   
+   1.2. Check `CHANGELOG.md` and `CONTRIBUTORS.md`files.
 2. Change the version in sparkx/pyproject.toml
 3. Change the version in sparkx/setup.py
 4. On the local machine, pull all changes of the main branch and create an annotated tag. For the exemplary version 1.0.12, this is done with the command
