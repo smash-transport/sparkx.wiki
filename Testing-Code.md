@@ -1,3 +1,5 @@
+# Tests
+
 This part of the wiki deals with the unit and integration tests for the SPARKX
 package. For this we use the package `pytest` as a testing framework.
 
@@ -71,3 +73,16 @@ pytest --cov=./ --cov-report=html
 from the `sparkx` directory. This generates a directory called `htmlcov`.
 Open the `index.html` file in your browser and check the coverage of each file.
 You can click on the  different code parts and see the uncovered regions.
+
+# Code formatting
+
+For PRs to the `main` or `sparkx_devel` branch we require a specific code 
+formatting using the `autopep8` package. The minimum version can be found in the
+`requirements.txt` file.
+To apply the code formatting to the codebase, you can run
+```
+autopep8 tests/ src/sparkx/ 
+```
+from the base directory.
+
+Further documentation of the package can be found here: [autopep8](https://github.com/hhatto/autopep8/tree/main)

@@ -7,4 +7,5 @@ Helpful developer information:
 - [Pip Installation in Editable Mode](Pip-install-in-editable-mode)
 - [How to Tag and Publish](How-to-tag-and-publish)
 - [Coding Conventions](Coding-Conventions)
-- [Testing Code](Testing-Code)
+- [Testing and Formatting Code](Testing-Code)
+- [Naming of Versions](Naming-of-Versions)
