@@ -10,3 +10,19 @@ All modules in this package follow distinct formatting structure which is summar
 
 ### Typing
 - SPARKX transitions to static typing. As Python is inherently non-statically typed, we use type hints and return hints and use a linter. This will become an automatic action in the future
+
+To run mypy on your entire project, follow these steps:
+
+Install mypy (if not already installed):
+
+`pip install mypy`
+
+Navigate to your project directory:
+
+
+`cd /path/to/your/project`
+
+Run mypy:
+
+`mypy .`
+
