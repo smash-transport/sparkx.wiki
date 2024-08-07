@@ -77,12 +77,12 @@ You can click on the  different code parts and see the uncovered regions.
 # Code formatting
 
 For PRs to the `main` or `sparkx_devel` branch we require a specific code 
-formatting using the `autopep8` package. The minimum version can be found in the
+formatting using the `black` package. The minimum version can be found in the
 `requirements.txt` file.
 To apply the code formatting to the codebase, you can run
 ```
-autopep8 tests/ src/sparkx/ 
+black tests/ src/sparkx/ 
 ```
-from the base directory.
+from the base directory. The line length (80 characters) is specified in `pyproject.toml` in the `[tool.black]` section.
 
-Further documentation of the package can be found here: [autopep8](https://github.com/hhatto/autopep8/tree/main)
+Further documentation of the package can be found here: [black](https://black.readthedocs.io/en/stable/index.html)
