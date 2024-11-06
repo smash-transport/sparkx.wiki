@@ -24,5 +24,5 @@ Navigate to your project directory:
 
 Run mypy:
 
-`mypy .`
+`mypy src/sparkx --ignore-missing-imports --show-error-codes --disallow-untyped-defs --disallow-untyped-calls`
 
