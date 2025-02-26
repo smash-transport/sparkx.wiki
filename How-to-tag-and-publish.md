@@ -5,6 +5,7 @@ If a new version has to be tagged, follow the steps below:
 pip install build
 pip install twine
 ```
+The devel branch was merged into main.
 
 1. Make sure all changes corresponding to the new version have been merged into the main branch
    
