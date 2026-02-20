@@ -5,6 +5,11 @@ If a new version has to be tagged, follow the steps below:
 pip install build
 pip install twine
 ```
+Before merging the devel branch to the main, make sure to run the script to update the copyright years:
+```
+python scripts/update_copyrights.py --write
+```
+
 The devel branch was merged into main.
 
 1. Make sure all changes corresponding to the new version have been merged into the main branch
